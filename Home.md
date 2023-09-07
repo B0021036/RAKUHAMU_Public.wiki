@@ -14,6 +14,6 @@
   - KWS007 システム機能一覧(Excel)
   - KWS009 システム構成図(Excel)
   - KWS010 CRUD図(Excel)
-  - [KWS011 モジュール設計](https://github.com/B0021004/KOUKETU_workflow/wiki/KWS011_%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E8%A8%AD%E8%A8%88)
+  - [12 モジュール設計](https://github.com/B0021004/KOUKETU_workflow/wiki/KWS011_%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E8%A8%AD%E8%A8%88)
 
 ### 🐹覚え書き
